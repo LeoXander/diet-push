@@ -1,0 +1,1406 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu: Dec 13–20, 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#0f1512;--surface:#161d19;--surface2:#1c2620;--surface3:#222e28;
+  --border:#2a3830;--border-light:#344840;--text:#dde8e2;--muted:#6a8070;
+  --green:#7ec89a;--green-dim:#3a6a50;--amber:#d4a84b;--amber-dim:#7a5a18;
+  --rose:#d4756a;--rose-dim:#7a3830;--blue:#6aaad4;--blue-dim:#2a5070;
+  --lavender:#a08ad4;--pantry:#7ec89a;--buy:#d4a84b;--leftover:#6aaad4;
+  color-scheme:dark;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'Instrument Sans',sans-serif;font-weight:300;line-height:1.6;}
+.page{max-width:1020px;margin:0 auto;padding-block:0 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));}
+header{padding:52px 0 28px;border-bottom:1px solid var(--border);margin-bottom:32px;}
+.header-grid{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;}
+.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--green);margin-bottom:14px;font-weight:500;}
+h1{font-family:'Fraunces',serif;font-size:clamp(34px,5vw,58px);font-weight:300;line-height:1.0;color:var(--text);}
+h1 em{font-style:italic;color:var(--green);}
+.header-right{text-align:right;}
+.macro-targets{display:flex;flex-direction:column;gap:5px;}
+.target-row{display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:11px;color:var(--muted);}
+.target-bar{height:3px;border-radius:2px;}
+.target-bar.cal{width:80px;background:linear-gradient(90deg,var(--amber),var(--amber-dim));}
+.target-bar.pro{width:60px;background:linear-gradient(90deg,var(--green),var(--green-dim));}
+.target-bar.fat{width:45px;background:linear-gradient(90deg,var(--rose),var(--rose-dim));}
+.target-bar.carb{width:55px;background:linear-gradient(90deg,var(--blue),var(--blue-dim));}
+.target-bar.fib{width:40px;background:linear-gradient(90deg,var(--lavender),#604a9a);}
+.target-val{font-size:12px;font-weight:500;color:var(--text);min-width:64px;text-align:right;}
+.legend{display:flex;gap:0;margin-bottom:24px;border:1px solid var(--border);border-radius:3px;overflow:hidden;background:var(--surface);flex-wrap:wrap;}
+.legend-item{display:flex;align-items:center;gap:7px;padding:9px 16px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;border-right:1px solid var(--border);color:var(--muted);}
+.legend-item:last-child{border-right:none;}
+.ldot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
+.ldot.p{background:var(--pantry);}.ldot.b{background:var(--buy);}.ldot.l{background:var(--leftover);}
+.nav{display:flex;gap:0;border-bottom:1px solid var(--border);margin-bottom:26px;overflow-x:auto;}
+.nav-btn{background:none;border:none;cursor:pointer;font-family:'Instrument Sans',sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:11px 18px;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;transition:color .2s,border-color .2s;}
+.nav-btn:hover{color:var(--text);}
+.nav-btn.active{color:var(--green);border-bottom-color:var(--green);}
+.view{display:none;}.view.active{display:block;}
+.daily-strip{background:var(--surface2);border:1px solid var(--border);border-radius:3px;padding:12px 18px;margin-bottom:18px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+.strip-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);flex-shrink:0;}
+.strip-macros{display:flex;gap:14px;flex-wrap:wrap;}
+.strip-m{display:flex;align-items:center;gap:5px;font-size:12px;}
+.strip-m .dot{width:6px;height:6px;border-radius:50%;}
+.strip-m span{color:var(--muted);}.strip-m strong{color:var(--text);font-weight:500;}
+.week-grid{display:flex;flex-direction:column;gap:10px;}
+.day-card{background:var(--surface);border:1px solid var(--border);border-radius:3px;overflow:hidden;}
+.day-card.today{border-color:var(--green-dim);}
+.day-header{display:grid;grid-template-columns:110px 1fr auto auto;align-items:center;padding:13px 18px;background:var(--surface2);cursor:pointer;user-select:none;gap:14px;transition:background .15s;}
+.day-card.today .day-header{background:#1a2820;}
+.day-header:hover{background:var(--surface3);}
+.day-name{font-family:'Fraunces',serif;font-size:19px;font-weight:600;color:var(--text);}
+.today-badge{display:inline-block;font-size:9px;letter-spacing:2px;text-transform:uppercase;background:var(--green-dim);color:var(--green);padding:2px 7px;border-radius:2px;margin-left:8px;vertical-align:middle;}
+.day-note{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);}
+.day-nutrition{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;}
+.day-nut{font-size:10px;padding:2px 8px;border-radius:2px;border:1px solid;white-space:nowrap;font-weight:500;}
+.day-nut.cal{color:var(--amber);border-color:var(--amber-dim);background:rgba(212,168,75,0.08);}
+.day-nut.pro{color:var(--green);border-color:var(--green-dim);background:rgba(126,200,154,0.08);}
+.day-toggle{color:var(--muted);font-size:15px;transition:transform .2s;flex-shrink:0;}
+.day-card.open .day-toggle{transform:rotate(90deg);}
+.meals-grid{display:grid;grid-template-columns:1fr 1fr 1fr;max-height:0;overflow:hidden;transition:max-height .4s ease;}
+.day-card.open .meals-grid{max-height:3000px;}
+.meals-grid.two-col{grid-template-columns:1fr 1fr;}
+.meals-grid.one-col{grid-template-columns:1fr;}
+.meal{padding:18px 20px;border-right:1px solid var(--border);border-top:1px solid var(--border);}
+.meal:last-child{border-right:none;}
+.meal-type{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-bottom:9px;font-weight:500;}
+.meal-dish{font-size:13.5px;line-height:1.5;color:var(--text);}
+.meal-note{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.5;}
+.nut-row{display:flex;gap:5px;flex-wrap:wrap;margin-top:9px;}
+.nut-pill{font-size:10px;padding:2px 7px;border-radius:2px;border:1px solid;font-weight:500;}
+.nut-pill.cal{color:var(--amber);border-color:var(--amber-dim);background:rgba(212,168,75,0.07);}
+.nut-pill.pro{color:var(--green);border-color:var(--green-dim);background:rgba(126,200,154,0.07);}
+.nut-pill.fat{color:var(--rose);border-color:var(--rose-dim);background:rgba(212,117,106,0.07);}
+.nut-pill.carb{color:var(--blue);border-color:var(--blue-dim);background:rgba(106,170,212,0.07);}
+.nut-pill.fib{color:var(--lavender);border-color:#604a9a;background:rgba(160,138,212,0.07);}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px;}
+.tag{font-size:9px;letter-spacing:1px;text-transform:uppercase;padding:2px 7px;border-radius:2px;border:1px solid;}
+.tag.pantry{color:var(--pantry);border-color:var(--green-dim);background:rgba(126,200,154,0.07);}
+.tag.buy{color:var(--buy);border-color:var(--amber-dim);background:rgba(212,168,75,0.07);}
+.tag.leftover{color:var(--leftover);border-color:var(--blue-dim);background:rgba(106,170,212,0.07);}
+.tag.prep{color:var(--lavender);border-color:#604a9a;background:rgba(160,138,212,0.07);}
+.tag.batch{color:var(--rose);border-color:var(--rose-dim);background:rgba(212,117,106,0.07);}
+.recipe-link{display:inline-block;background:none;border:0;padding:0;font-family:inherit;margin-top:9px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);cursor:pointer;border-bottom:1px solid transparent;transition:border-color .2s;}
+.recipe-link:hover{border-bottom-color:var(--green);}
+.batch-box{margin-top:10px;padding:8px 12px;background:rgba(212,117,106,0.07);border:1px solid var(--rose-dim);border-radius:3px;font-size:11.5px;color:var(--rose);line-height:1.5;}
+/* BATCHES */
+.batch-overview{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px;margin-bottom:22px;}
+.batch-overview[hidden]{display:none;}
+.batch-card{background:var(--surface);border:1px solid var(--rose-dim);border-radius:3px;padding:16px 18px;min-width:0;}
+.batch-card-head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+.batch-card-title{font-family:'Fraunces',serif;font-size:17px;font-weight:600;color:var(--text);line-height:1.25;}
+.batch-card-cooked{font-size:11.5px;color:var(--muted);margin-bottom:10px;}
+.batch-flow{list-style:none;display:flex;flex-direction:column;gap:0;}
+.batch-flow li{display:grid;grid-template-columns:92px 1fr;gap:10px;font-size:12px;padding:5px 0;border-top:1px solid var(--border);}
+.batch-flow .bf-day{color:var(--rose);font-weight:500;}
+.batch-flow .bf-meal{color:var(--text);min-width:0;}
+.bmark{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:var(--rose-dim);color:var(--text);font-size:11px;font-weight:500;flex-shrink:0;font-family:'Instrument Sans',sans-serif;letter-spacing:0;}
+.bmark.sm{width:16px;height:16px;font-size:9.5px;margin-right:6px;vertical-align:1px;}
+.day-name .bmark{margin-left:8px;vertical-align:3px;}
+/* RECIPE MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(5,10,8,.88);z-index:200;align-items:flex-start;justify-content:center;padding:32px 16px;overflow-y:auto;}
+.modal-overlay.open{display:flex;}
+.modal{background:var(--surface);border:1px solid var(--border-light);border-radius:4px;max-width:680px;width:100%;padding:44px;position:relative;animation:mIn .2s ease;}
+@keyframes mIn{from{opacity:0;transform:translateY(10px)}}
+.modal-close{position:absolute;top:16px;right:20px;background:none;border:none;cursor:pointer;font-size:20px;color:var(--muted);transition:color .2s;}
+.modal-close:hover{color:var(--text);}
+.modal-cuisine{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--green);margin-bottom:10px;font-weight:500;}
+.modal h2{font-family:'Fraunces',serif;font-size:26px;font-weight:300;margin-bottom:10px;line-height:1.2;color:var(--text);}
+.modal-meta{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-bottom:20px;padding-bottom:18px;border-bottom:1px solid var(--border);}
+.nut-box{background:var(--surface2);border:1px solid var(--border);border-radius:3px;padding:14px 18px;margin-bottom:22px;}
+.nut-box-title{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:10px;font-weight:500;}
+.nut-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;}
+.nut-cell{text-align:center;}
+.nut-cell .val{font-family:'Fraunces',serif;font-size:22px;font-weight:600;line-height:1;}
+.nut-cell .lbl{font-size:10px;color:var(--muted);margin-top:3px;letter-spacing:1px;text-transform:uppercase;}
+.nut-cell.cal .val{color:var(--amber);}.nut-cell.pro .val{color:var(--green);}
+.nut-cell.fat .val{color:var(--rose);}.nut-cell.carb .val{color:var(--blue);}
+.nut-cell.fib .val{color:var(--lavender);}
+.pantry-note{background:rgba(126,200,154,0.06);border:1px solid var(--green-dim);border-radius:3px;padding:10px 14px;font-size:12px;color:var(--green);margin-bottom:20px;line-height:1.6;}
+.prep-note{background:rgba(160,138,212,0.07);border:1px solid #604a9a;border-radius:3px;padding:10px 14px;font-size:12px;color:var(--lavender);margin-bottom:20px;line-height:1.6;}
+.modal-section{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:12px;margin-top:4px;font-weight:500;}
+.ingredients-list{list-style:none;margin-bottom:24px;}
+.ingredients-list li{font-size:13px;padding:6px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:baseline;gap:16px;}
+.ingredients-list li:last-child{border-bottom:none;}
+.ing-name{color:var(--text);}.ing-qty{color:var(--muted);white-space:nowrap;font-size:12px;}
+.ing-p{color:var(--pantry);font-size:10px;margin-left:4px;}
+.ingredients-list li.ing-group{display:block;border-bottom:1px solid var(--border-light);padding:14px 0 6px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);font-weight:500;}
+.ingredients-list li.ing-group:first-child{padding-top:2px;}
+.span-box{display:flex;gap:10px;align-items:flex-start;background:rgba(212,117,106,0.07);border:1px solid var(--rose-dim);border-radius:3px;padding:10px 14px;font-size:12px;color:var(--rose);margin-bottom:20px;line-height:1.6;}
+.steps-list{list-style:none;counter-reset:steps;}
+.steps-list li{counter-increment:steps;display:grid;grid-template-columns:30px 1fr;gap:12px;margin-bottom:16px;font-size:13px;line-height:1.65;color:var(--muted);align-items:start;}
+.steps-list li::before{content:counter(steps);font-family:'Fraunces',serif;font-size:20px;color:var(--green);line-height:1.1;font-weight:600;}
+.steps-list li span{color:var(--text);}
+/* GROCERY */
+.grocery-header{margin-bottom:22px;}
+.grocery-header h2{font-family:'Fraunces',serif;font-size:28px;font-weight:300;margin-bottom:8px;color:var(--text);}
+.grocery-header p{font-size:13px;color:var(--muted);line-height:1.7;max-width:600px;}
+.pantry-section{background:rgba(126,200,154,0.05);border:1px solid var(--green-dim);border-radius:3px;padding:20px 24px;margin-bottom:20px;}
+.pantry-section h3{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--pantry);margin-bottom:14px;font-weight:500;}
+.pantry-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:6px;}
+.pantry-item{font-size:12.5px;color:var(--green);display:flex;align-items:flex-start;gap:8px;line-height:1.5;border-radius:2px;padding:1px 3px;}
+.pantry-item .ck{color:var(--green-dim);flex-shrink:0;}
+.pantry-item .rem{font-size:10px;color:var(--green-dim);font-style:italic;}
+.grocery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:12px;}
+.grocery-cat{background:var(--surface);border:1px solid var(--border);border-radius:3px;padding:18px;}
+.grocery-cat h3{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--amber);margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--border);font-weight:500;}
+.grocery-cat ul{list-style:none;}
+.grocery-cat li{font-size:12.5px;padding:5px 0;border-bottom:1px solid var(--border);}
+.grocery-cat li:last-child{border-bottom:none;}
+.li-name{color:var(--text);display:block;}.li-note{font-size:10.5px;color:var(--muted);display:block;margin-top:1px;}
+.snack-section{background:rgba(106,170,212,0.05);border:1px solid var(--blue-dim);border-radius:3px;padding:20px 24px;margin-bottom:20px;}
+.snack-section h3{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--blue);margin-bottom:14px;font-weight:500;}
+.snack-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:8px;}
+.snack-item{font-size:12.5px;color:var(--blue);display:flex;align-items:flex-start;gap:8px;line-height:1.5;}
+.snack-item .sk{color:var(--blue-dim);flex-shrink:0;}
+/* CLICKABLE GROCERY ITEMS */
+.clickable{cursor:pointer;}
+.pantry-item.clickable:hover{background:rgba(212,168,75,.06);color:var(--amber);}
+.pantry-item.clickable:hover .ck,.pantry-item.clickable:hover .rem{color:var(--amber-dim);}
+.grocery-cat li.clickable:hover .li-name{color:var(--amber);}
+/* USAGE POPUP */
+/* PRINT */
+.print-btn{display:block;margin:44px auto 0;padding:12px 38px;background:none;border:1px solid var(--green);color:var(--green);font-family:'Instrument Sans',sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:background .2s,color .2s;}
+.print-btn:hover{background:var(--green);color:var(--bg);}
+@media(max-width:640px){
+  .meals-grid,.meals-grid.two-col,.meals-grid.one-col{grid-template-columns:1fr;}
+  .meal{border-right:none;}
+  .day-header{grid-template-columns:1fr auto;}
+  .day-nutrition{display:none;}
+  .modal{padding:28px 18px;}
+  header{padding:36px 0 22px;}
+  .nut-grid{grid-template-columns:repeat(3,1fr);}
+  .header-grid{grid-template-columns:1fr;}
+  .header-right{display:none;}
+}
+@media print{
+  .nav,.print-btn,.recipe-link,.day-toggle{display:none!important;}
+  .view{display:block!important;}
+  .meals-grid{max-height:none!important;}
+  .day-card{break-inside:avoid;}
+  body{background:white;color:black;}
+}
+.recipe-src{display:none;}
+/* Mobile: grid children may shrink, and long names wrap instead of widening the page. */
+.day-card,.meal,.grocery-cat,.batch-card,.strip-m{min-width:0;}
+.meal-dish,.meal-note,.day-note,.li-name,.li-note,.ing-name,.snack-item,.bf-meal,.modal h2,.steps-list li{overflow-wrap:anywhere;}
+html,body{max-width:100%;}
+.ing-opt{color:var(--muted);font-size:11px;margin-left:6px;}
+.ing-note{display:block;color:var(--muted);font-size:11.5px;margin-top:2px;}
+.recipe-notes{margin-top:18px;font-size:13px;color:var(--muted);line-height:1.6;white-space:pre-line;}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="header-grid">
+      <div>
+        <div class="eyebrow">Menu: Dec 13–20, 2026 · Dec 13 – Dec 20</div>
+        <h1>Meal Plan<br><em>&amp; Nutrition</em></h1>
+      </div>
+      <div class="header-right">
+        <div class="macro-targets">
+          <div class="target-row"><span>Daily Target (household)</span></div>
+          <div class="target-row"><div class="target-bar cal"></div><span>Calories</span><strong class="target-val">~3,650 kcal</strong></div>
+          <div class="target-row"><div class="target-bar pro"></div><span>Protein</span><strong class="target-val">~255g</strong></div>
+          <div class="target-row"><div class="target-bar fat"></div><span>Fat</span><strong class="target-val">~120g</strong></div>
+          <div class="target-row"><div class="target-bar carb"></div><span>Carbs</span><strong class="target-val">~350g</strong></div>
+          <div class="target-row"><div class="target-bar fib"></div><span>Fiber</span><strong class="target-val">~51g</strong></div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="legend">
+    <div class="legend-item"><div class="ldot b"></div>Cooked fresh</div>
+    <div class="legend-item"><div class="ldot l"></div>Leftover</div>
+  </div>
+  <div class="nav">
+    <button class="nav-btn active" onclick="showView('plan',this)">Meal Plan</button>
+    <button class="nav-btn" onclick="showView('grocery',this)">Grocery List</button>
+  </div>
+
+  <div id="view-plan" class="view active">
+    <div class="daily-strip">
+      <span class="strip-label">Daily Target · household</span>
+      <div class="strip-macros">
+        <div class="strip-m"><div class="dot" style="background:var(--amber)"></div><span>Cal:</span><strong>~3,650 kcal</strong></div>
+        <div class="strip-m"><div class="dot" style="background:var(--green)"></div><span>Protein:</span><strong>~255g</strong></div>
+        <div class="strip-m"><div class="dot" style="background:var(--rose)"></div><span>Fat:</span><strong>~120g</strong></div>
+        <div class="strip-m"><div class="dot" style="background:var(--blue)"></div><span>Carbs:</span><strong>~350g</strong></div>
+        <div class="strip-m"><div class="dot" style="background:var(--lavender)"></div><span>Fiber:</span><strong>~51g</strong></div>
+      </div>
+    </div>
+    <div class="batch-overview">
+      <div class="batch-card">
+        <div class="batch-card-head"><span class="batch-card-title">Prep schedule</span></div>
+        <ul class="batch-flow">
+          <li><span class="bf-day">Mon Dec 14 20:00</span><span class="bf-meal">Thaw ground turkey (Tue bulgogi bowls)</span></li>
+          <li><span class="bf-day">Wed Dec 16 20:00</span><span class="bf-meal">Thaw chicken thighs (Thu hoisin chicken)</span></li>
+          <li><span class="bf-day">Thu Dec 17 20:00</span><span class="bf-meal">Thaw chicken breasts (Fri tavuk sote)</span></li>
+          <li><span class="bf-day">Fri Dec 18 20:00</span><span class="bf-meal">Thaw leg of lamb (Sat lamb shawarma)</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="week-grid">
+      <div class="day-card open">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="true" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Sunday</span>
+          <span class="day-note">Dec 13 · Menu starts at dinner. Shop today before dinner (beef fresh for tonight). Freeze the turkey, chicken thighs and lamb.</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">630 kcal / person</span>
+            <span class="day-nut pro">36g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid one-col">
+          <div class="meal">
+            <div class="meal-type">Dinner · 4 portions · 40 min</div>
+            <div class="meal-dish">Moroccan-spiced beef &amp; chickpea skillet with couscous, roasted broccoli &amp; peppers</div>
+            <div class="meal-note">Brown 800g (1.75 lb) ground beef as one batch: 456g raw goes into tonight&#39;s 4 portions; set aside the other ~40% (342g raw) of the seasoned beef for Monday&#39;s fattoush. Roasted broccoli &amp; peppers (pantry, urgent) replace the Costco frozen veg. 2 portions carry to Mon lunch.</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">630 kcal</span>
+              <span class="nut-pill pro">36g</span>
+              <span class="nut-pill fat">23g</span>
+              <span class="nut-pill carb">66g</span>
+              <span class="nut-pill fib">12g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('moroccan-beef-chickpea')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="false" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Monday</span>
+          <span class="day-note">Dec 14 · Can cook breakfast</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">1,630 kcal / person</span>
+            <span class="day-nut pro">95g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid">
+          <div class="meal">
+            <div class="meal-type">Breakfast · 2 portions · 2 min</div>
+            <div class="meal-dish">Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</div>
+            <div class="meal-note">Assembled in the morning, no cooking</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">400 kcal</span>
+              <span class="nut-pill pro">23g</span>
+              <span class="nut-pill fat">18g</span>
+              <span class="nut-pill carb">35g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('granola-yogurt')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Lunch · 2 portions · 5 min</div>
+            <div class="meal-dish">Moroccan beef &amp; chickpea skillet (carry-over)</div>
+            <div class="tags">
+              <span class="tag leftover">Leftover</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">630 kcal</span>
+              <span class="nut-pill pro">36g</span>
+              <span class="nut-pill fat">23g</span>
+              <span class="nut-pill carb">66g</span>
+              <span class="nut-pill fib">12g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('moroccan-beef-chickpea')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Dinner · 3 portions · 20 min</div>
+            <div class="meal-dish">Warm spiced beef fattoush with garlic yogurt (batch beef)</div>
+            <div class="meal-note">Uses the batch beef set aside Sunday; just reheat it with the spices. Red bell peppers (on hand) replace the radishes. 1 portion carries to Tue lunch (Person B).</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">600 kcal</span>
+              <span class="nut-pill pro">36g</span>
+              <span class="nut-pill fat">31g</span>
+              <span class="nut-pill carb">40g</span>
+              <span class="nut-pill fib">7g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('beef-fattoush')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="false" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Tuesday</span>
+          <span class="day-note">Dec 15 · No morning cooking</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">1,750 kcal / person</span>
+            <span class="day-nut pro">108g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid">
+          <div class="meal">
+            <div class="meal-type">Breakfast · 2 portions · 2 min</div>
+            <div class="meal-dish">Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</div>
+            <div class="meal-note">Assembled in the morning, no cooking</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">400 kcal</span>
+              <span class="nut-pill pro">23g</span>
+              <span class="nut-pill fat">18g</span>
+              <span class="nut-pill carb">35g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('granola-yogurt')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Lunch · 1 portion · 5 min</div>
+            <div class="meal-dish">Warm spiced beef fattoush (carry-over, Person B)</div>
+            <div class="tags">
+              <span class="tag leftover">Leftover</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">600 kcal</span>
+              <span class="nut-pill pro">36g</span>
+              <span class="nut-pill fat">31g</span>
+              <span class="nut-pill carb">40g</span>
+              <span class="nut-pill fib">7g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('beef-fattoush')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Dinner · 4 portions · 20 min</div>
+            <div class="meal-dish">Ground turkey bulgogi bowls with sesame spinach, pickled cucumber &amp; egg</div>
+            <div class="meal-note">Cook brown rice fresh (or use basmati on hand). 2 portions carry to Wed lunch.</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">750 kcal</span>
+              <span class="nut-pill pro">49g</span>
+              <span class="nut-pill fat">28g</span>
+              <span class="nut-pill carb">71g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('turkey-bulgogi-bowls')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="false" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Wednesday</span>
+          <span class="day-note">Dec 16 · No morning cooking</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">1,870 kcal / person</span>
+            <span class="day-nut pro">103g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid">
+          <div class="meal">
+            <div class="meal-type">Breakfast · 2 portions · 2 min</div>
+            <div class="meal-dish">Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</div>
+            <div class="meal-note">Assembled in the morning, no cooking</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">400 kcal</span>
+              <span class="nut-pill pro">23g</span>
+              <span class="nut-pill fat">18g</span>
+              <span class="nut-pill carb">35g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('granola-yogurt')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Lunch · 2 portions · 5 min</div>
+            <div class="meal-dish">Turkey bulgogi bowls (carry-over)</div>
+            <div class="tags">
+              <span class="tag leftover">Leftover</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">750 kcal</span>
+              <span class="nut-pill pro">49g</span>
+              <span class="nut-pill fat">28g</span>
+              <span class="nut-pill carb">71g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('turkey-bulgogi-bowls')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Dinner · 3 portions · 30 min</div>
+            <div class="meal-dish">Kani salad bowl with mango, edamame &amp; toasted panko</div>
+            <div class="meal-note">Almost no cooking. Sriracha on Person B&#39;s bowl only. 1 portion carries to Thu lunch (Person B).</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">720 kcal</span>
+              <span class="nut-pill pro">31g</span>
+              <span class="nut-pill fat">16g</span>
+              <span class="nut-pill carb">113g</span>
+              <span class="nut-pill fib">9g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('kani-salad-bowl')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="false" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Thursday</span>
+          <span class="day-note">Dec 17 · No morning cooking</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">1,640 kcal / person</span>
+            <span class="day-nut pro">93g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid">
+          <div class="meal">
+            <div class="meal-type">Breakfast · 2 portions · 2 min</div>
+            <div class="meal-dish">Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</div>
+            <div class="meal-note">Assembled in the morning, no cooking</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">400 kcal</span>
+              <span class="nut-pill pro">23g</span>
+              <span class="nut-pill fat">18g</span>
+              <span class="nut-pill carb">35g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('granola-yogurt')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Lunch · 1 portion · 5 min</div>
+            <div class="meal-dish">Kani salad bowl (carry-over, Person B)</div>
+            <div class="tags">
+              <span class="tag leftover">Leftover</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">720 kcal</span>
+              <span class="nut-pill pro">31g</span>
+              <span class="nut-pill fat">16g</span>
+              <span class="nut-pill carb">113g</span>
+              <span class="nut-pill fib">9g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('kani-salad-bowl')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Dinner · 4 portions · 25 min</div>
+            <div class="meal-dish">Hoisin chicken thighs with steamed broccoli &amp; rice noodles</div>
+            <div class="meal-note">Flat rice noodles (on hand) replace the jasmine rice. Macros adjusted for the noodles. 2 portions carry to Fri lunch.</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">520 kcal</span>
+              <span class="nut-pill pro">39g</span>
+              <span class="nut-pill fat">14g</span>
+              <span class="nut-pill carb">50g</span>
+              <span class="nut-pill fib">14g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('hoisin-chicken-thighs')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="false" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Friday</span>
+          <span class="day-note">Dec 18 · Can cook breakfast</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">1,520 kcal / person</span>
+            <span class="day-nut pro">115g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid">
+          <div class="meal">
+            <div class="meal-type">Breakfast · 2 portions · 2 min</div>
+            <div class="meal-dish">Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</div>
+            <div class="meal-note">Assembled in the morning, no cooking</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">400 kcal</span>
+              <span class="nut-pill pro">23g</span>
+              <span class="nut-pill fat">18g</span>
+              <span class="nut-pill carb">35g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('granola-yogurt')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Lunch · 2 portions · 5 min</div>
+            <div class="meal-dish">Hoisin chicken &amp; rice noodles (carry-over)</div>
+            <div class="tags">
+              <span class="tag leftover">Leftover</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">520 kcal</span>
+              <span class="nut-pill pro">39g</span>
+              <span class="nut-pill fat">14g</span>
+              <span class="nut-pill carb">50g</span>
+              <span class="nut-pill fib">14g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('hoisin-chicken-thighs')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Dinner · 4 portions · 25 min</div>
+            <div class="meal-dish">Turkish chicken &amp; pepper skillet (tavuk sote) with bulgur pilaf</div>
+            <div class="meal-note">Uses the frozen chicken breasts (700g of the 908g). 2 portions carry to Sat lunch.</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">600 kcal</span>
+              <span class="nut-pill pro">53g</span>
+              <span class="nut-pill fat">16g</span>
+              <span class="nut-pill carb">62g</span>
+              <span class="nut-pill fib">15g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('tavuk-sote-bulgur')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="false" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Saturday</span>
+          <span class="day-note">Dec 19 · Can cook breakfast</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">1,680 kcal / person</span>
+            <span class="day-nut pro">134g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid">
+          <div class="meal">
+            <div class="meal-type">Breakfast · 2 portions · 2 min</div>
+            <div class="meal-dish">Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</div>
+            <div class="meal-note">Assembled in the morning, no cooking</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">400 kcal</span>
+              <span class="nut-pill pro">23g</span>
+              <span class="nut-pill fat">18g</span>
+              <span class="nut-pill carb">35g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('granola-yogurt')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Lunch · 2 portions · 5 min</div>
+            <div class="meal-dish">Tavuk sote with bulgur (carry-over)</div>
+            <div class="tags">
+              <span class="tag leftover">Leftover</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">600 kcal</span>
+              <span class="nut-pill pro">53g</span>
+              <span class="nut-pill fat">16g</span>
+              <span class="nut-pill carb">62g</span>
+              <span class="nut-pill fib">15g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('tavuk-sote-bulgur')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Dinner · 4 portions · 30 min</div>
+            <div class="meal-dish">Sheet-pan lamb shawarma with pita, garlic yogurt &amp; chopped salad</div>
+            <div class="meal-note">Marinate 2 hours ahead (e.g. from 3 PM). 2 portions carry to Sun lunch.</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">680 kcal</span>
+              <span class="nut-pill pro">58g</span>
+              <span class="nut-pill fat">29g</span>
+              <span class="nut-pill carb">49g</span>
+              <span class="nut-pill fib">8g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('lamb-shawarma')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+      <div class="day-card">
+        <div class="day-header" role="button" tabindex="0" aria-expanded="false" onclick="toggleDay(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleDay(this);}">
+          <span class="day-name">Sunday</span>
+          <span class="day-note">Dec 20 · Menu ends after lunch</span>
+          <div class="day-nutrition">
+            <span class="day-nut cal">1,080 kcal / person</span>
+            <span class="day-nut pro">81g prot / person</span>
+          </div>
+          <span class="day-toggle">›</span>
+        </div>
+        <div class="meals-grid two-col">
+          <div class="meal">
+            <div class="meal-type">Breakfast · 2 portions · 2 min</div>
+            <div class="meal-dish">Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</div>
+            <div class="meal-note">Assembled in the morning, no cooking</div>
+            <div class="tags">
+              <span class="tag buy">Cooked fresh</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">400 kcal</span>
+              <span class="nut-pill pro">23g</span>
+              <span class="nut-pill fat">18g</span>
+              <span class="nut-pill carb">35g</span>
+              <span class="nut-pill fib">10g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('granola-yogurt')">View Recipe →</button>
+          </div>
+          <div class="meal">
+            <div class="meal-type">Lunch · 2 portions · 5 min</div>
+            <div class="meal-dish">Lamb shawarma with pita (carry-over)</div>
+            <div class="tags">
+              <span class="tag leftover">Leftover</span>
+            </div>
+            <div class="nut-row">
+              <span class="nut-pill cal">680 kcal</span>
+              <span class="nut-pill pro">58g</span>
+              <span class="nut-pill fat">29g</span>
+              <span class="nut-pill carb">49g</span>
+              <span class="nut-pill fib">8g fiber</span>
+            </div>
+            <button type="button" class="recipe-link" onclick="openRecipe('lamb-shawarma')">View Recipe →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="view-grocery" class="view">
+    <div class="grocery-header">
+      <h2>Grocery List</h2>
+      <p>Generated Dec 13 for the menu starting Dec 13.</p>
+    </div>
+    <div class="snack-section">
+      <h3>Suggestions</h3>
+      <div class="snack-grid">
+        <div class="snack-item"><span class="sk">·</span>Apples — 5 piece</div>
+        <div class="snack-item"><span class="sk">·</span>Pears — 4 piece</div>
+        <div class="snack-item"><span class="sk">·</span>Clementines — 2 lb (1 bag)</div>
+        <div class="snack-item"><span class="sk">·</span>Baby carrots — 1 lb</div>
+        <div class="snack-item"><span class="sk">·</span>Hummus — 10 oz (with baby carrots)</div>
+      </div>
+    </div>
+    <div class="grocery-grid">
+      <div class="grocery-cat">
+        <h3>Proteins</h3>
+        <ul>
+          <li>
+            <span class="li-name">Ground beef — 798 g</span>
+            <span class="li-note">Sun dinner, Mon dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Ground turkey 93/7 — 604 g</span>
+            <span class="li-note">Tue dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Chicken thighs — 908 g</span>
+            <span class="li-note">Thu dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Chicken breast — 700 g</span>
+            <span class="li-note">Fri dinner; pantry has 908g (2 lb); check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Boneless leg of lamb — 900 g</span>
+            <span class="li-note">Sat dinner</span>
+          </li>
+        </ul>
+      </div>
+      <div class="grocery-cat">
+        <h3>Produce</h3>
+        <ul>
+          <li>
+            <span class="li-name">Yellow onion — 2 piece</span>
+            <span class="li-note">Sun dinner, Mon dinner, Fri dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Garlic — 3 head</span>
+            <span class="li-note">Sun dinner, Mon dinner, Tue dinner, Thu dinner, Fri dinner, Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Ground ginger — 3 ml</span>
+            <span class="li-note">Sun dinner; pantry has 1 small knob; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Tomato paste — 45 ml</span>
+            <span class="li-note">Sun dinner, Fri dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Lemon juice — 119 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Fresh parsley — 146 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Fri dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Broccoli (on hand) — 6 head</span>
+            <span class="li-note">Sun dinner, Thu dinner; pantry has 2 crowns (bought Dec 7); check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Red bell peppers (on hand, older pair) — 4 piece</span>
+            <span class="li-note">Sun dinner, Mon dinner; pantry has 4 (2 from Nov 30, 2 from Dec 7); check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Iceberg lettuce — 1 head</span>
+            <span class="li-note">Mon dinner</span>
+          </li>
+          <li>
+            <span class="li-name">English cucumber — 4 piece</span>
+            <span class="li-note">Mon dinner, Tue dinner, Wed dinner, Sat dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Dried mint — 4 ml</span>
+            <span class="li-note">Mon dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">apple — 120 g</span>
+            <span class="li-note">Tue dinner</span>
+          </li>
+          <li>
+            <span class="li-name">ginger — 7 ml</span>
+            <span class="li-note">Tue dinner; pantry has 1 small knob; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">baby spinach — 372 g</span>
+            <span class="li-note">Tue dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Scallions — 11 piece</span>
+            <span class="li-note">Tue dinner, Wed dinner, Thu dinner; pantry has partial bunch; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Carrots — 3 piece</span>
+            <span class="li-note">Wed dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Bell peppers — 2 piece</span>
+            <span class="li-note">Fri dinner; pantry has 4 (2 from Nov 30, 2 from Dec 7); check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Red onion — 1 piece</span>
+            <span class="li-note">Sat dinner</span>
+          </li>
+          <li>
+            <span class="li-name">fresh dill — 15 ml</span>
+            <span class="li-note">Sat dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Dill pickles — 80 g</span>
+            <span class="li-note">Sat dinner</span>
+          </li>
+        </ul>
+      </div>
+      <div class="grocery-cat">
+        <h3>Dairy &amp; Eggs</h3>
+        <ul>
+          <li>
+            <span class="li-name">Greek yogurt 2% — 3.09 kg</span>
+            <span class="li-note">Sun dinner, Mon breakfast, Mon dinner, Tue breakfast, Wed breakfast, Wed dinner, Thu breakfast, Fri breakfast, Fri dinner, Sat breakfast, Sat dinner, Sun breakfast; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Feta — 45 g</span>
+            <span class="li-note">Mon dinner; pantry has 1 × 4 oz block; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Eggs — 4 piece</span>
+            <span class="li-note">Tue dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Butter — 15 ml</span>
+            <span class="li-note">Fri dinner; pantry has on hand; check before buying</span>
+          </li>
+        </ul>
+      </div>
+      <div class="grocery-cat">
+        <h3>Bakery &amp; Grains</h3>
+        <ul>
+          <li>
+            <span class="li-name">Whole-wheat couscous — 200 g</span>
+            <span class="li-note">Sun dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Granola — 280 g</span>
+            <span class="li-note">Mon breakfast, Tue breakfast, Wed breakfast, Thu breakfast, Fri breakfast, Sat breakfast, Sun breakfast; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Whole-wheat pita — 7 piece</span>
+            <span class="li-note">Mon dinner, Sat dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Cooked brown rice — 548 g</span>
+            <span class="li-note">Tue dinner</span>
+          </li>
+          <li>
+            <span class="li-name">rice vinegar — 104 ml</span>
+            <span class="li-note">Tue dinner, Wed dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Flat rice noodles (on hand) — 268 g</span>
+            <span class="li-note">Thu dinner; pantry has 1 × 14 oz; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Bulgur — 248 g</span>
+            <span class="li-note">Fri dinner; pantry has on hand; check before buying</span>
+          </li>
+        </ul>
+      </div>
+      <div class="grocery-cat">
+        <h3>Pantry</h3>
+        <ul>
+          <li>
+            <span class="li-name">Cumin — 22 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Fri dinner, Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Paprika — 17 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Fri dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Cinnamon — 5 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Salt — 31 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Tue dinner, Wed dinner, Fri dinner, Sat dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Black pepper — 8 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Tue dinner, Fri dinner, Sat dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Chickpeas — 426 g</span>
+            <span class="li-note">Sun dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Olive oil (for roasting veg) — 128 ml</span>
+            <span class="li-note">Sun dinner, Mon dinner, Tue dinner, Fri dinner, Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Walnuts — 140 g</span>
+            <span class="li-note">Mon breakfast, Tue breakfast, Wed breakfast, Thu breakfast, Fri breakfast, Sat breakfast, Sun breakfast; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">soy sauce — 101 ml</span>
+            <span class="li-note">Tue dinner, Wed dinner, Thu dinner</span>
+          </li>
+          <li>
+            <span class="li-name">honey — 37 ml</span>
+            <span class="li-note">Tue dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">sesame oil — 41 ml</span>
+            <span class="li-note">Tue dinner, Wed dinner, Thu dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">sesame seeds — 22 ml</span>
+            <span class="li-note">Tue dinner, Wed dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Sugar — 10 ml</span>
+            <span class="li-note">Wed dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Hoisin sauce — 89 ml</span>
+            <span class="li-note">Thu dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Neutral oil — 30 ml</span>
+            <span class="li-note">Thu dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Dried oregano — 5 ml</span>
+            <span class="li-note">Fri dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">sweet paprika — 8 ml</span>
+            <span class="li-note">Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">turmeric — 3 ml</span>
+            <span class="li-note">Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+        </ul>
+      </div>
+      <div class="grocery-cat">
+        <h3>Frozen</h3>
+        <ul>
+          <li>
+            <span class="li-name">Frozen raspberries — 980 g</span>
+            <span class="li-note">Mon breakfast, Tue breakfast, Wed breakfast, Thu breakfast, Fri breakfast, Sat breakfast, Sun breakfast</span>
+          </li>
+          <li>
+            <span class="li-name">Frozen shelled edamame — 425 g</span>
+            <span class="li-note">Tue dinner, Wed dinner; pantry has 1 × 12 oz; check before buying</span>
+          </li>
+        </ul>
+      </div>
+      <div class="grocery-cat">
+        <h3>Other</h3>
+        <ul>
+          <li>
+            <span class="li-name">Water — 620 ml</span>
+            <span class="li-note">Sun dinner, Fri dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Chia seeds — 168 g</span>
+            <span class="li-note">Mon breakfast, Tue breakfast, Wed breakfast, Thu breakfast, Fri breakfast, Sat breakfast, Sun breakfast</span>
+          </li>
+          <li>
+            <span class="li-name">Ground coriander — 9 ml</span>
+            <span class="li-note">Mon dinner, Sat dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Tomatoes — 5 piece</span>
+            <span class="li-note">Mon dinner, Fri dinner; pantry has 2 × 14.5 oz cans, 1 × 28 oz can; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Sumac — 8 ml</span>
+            <span class="li-note">Mon dinner; pantry has on hand; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">Imitation crab (kani) sticks — 453 g</span>
+            <span class="li-note">Wed dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Mango — 1 piece</span>
+            <span class="li-note">Wed dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Kewpie mayo — 30 ml</span>
+            <span class="li-note">Wed dinner</span>
+          </li>
+          <li>
+            <span class="li-name">Panko — 21 g</span>
+            <span class="li-note">Wed dinner; pantry has 1 × 8 oz; check before buying</span>
+          </li>
+          <li>
+            <span class="li-name">cherry tomatoes — 300 g</span>
+            <span class="li-note">Sat dinner</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Recipe sources: copied into the modal by openRecipe() -->
+<div class="recipe-src" id="recipe-beef-fattoush">
+  <div class="modal-cuisine">middle eastern · salad entrée</div>
+  <h2>Warm Spiced Beef Fattoush with Garlic Yogurt</h2>
+  <div class="modal-meta"><span>⏱ 30 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">600</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">36g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">31g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">40g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">7g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Ground beef</span><span class="ing-qty">114 g</span></li>
+    <li><span class="ing-name">Yellow onion<span class="ing-note">(~150g), finely diced</span></span><span class="ing-qty">0.12 piece</span></li>
+    <li><span class="ing-name">Garlic<span class="ing-note">minced</span></span><span class="ing-qty">0.5 clove</span></li>
+    <li><span class="ing-name">Cumin</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Ground coriander</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Paprika</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Cinnamon</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">Salt</span><span class="ing-qty">0.19 tsp</span></li>
+    <li><span class="ing-name">Black pepper</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">Whole-wheat pita<span class="ing-note">cut into 8 wedges each</span></span><span class="ing-qty">0.75 piece</span></li>
+    <li><span class="ing-name">Olive oil</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">Salt</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">Iceberg lettuce<span class="ing-note">chopped</span></span><span class="ing-qty">0.25 head</span></li>
+    <li><span class="ing-name">Tomatoes<span class="ing-note">(~360g), diced; medium</span></span><span class="ing-qty">0.75 piece</span></li>
+    <li><span class="ing-name">English cucumber<span class="ing-note">(~400g), diced</span></span><span class="ing-qty">0.25 piece</span></li>
+    <li><span class="ing-name">Radishes<span class="ing-note">(~100g), thinly sliced</span></span><span class="ing-qty">1.5 piece</span></li>
+    <li><span class="ing-name">Fresh parsley<span class="ing-note">chopped</span></span><span class="ing-qty">0.12 cup</span></li>
+    <li><span class="ing-name">Dried mint</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Feta<span class="ing-note">crumbled</span></span><span class="ing-qty">15 g</span></li>
+    <li><span class="ing-name">Olive oil</span><span class="ing-qty">0.5 tbsp</span></li>
+    <li><span class="ing-name">Lemon juice</span><span class="ing-qty">0.75 tbsp</span></li>
+    <li><span class="ing-name">Sumac<span class="ing-note">(or 1 tsp lemon zest)</span></span><span class="ing-qty">0.5 tsp</span></li>
+    <li><span class="ing-name">Garlic<span class="ing-note">grated</span></span><span class="ing-qty">0.25 clove</span></li>
+    <li><span class="ing-name">Salt</span><span class="ing-qty">0.12 tsp</span></li>
+    <li><span class="ing-name">Greek yogurt 2%</span><span class="ing-qty">50 g</span></li>
+    <li><span class="ing-name">Garlic<span class="ing-note">grated</span></span><span class="ing-qty">0.25 clove</span></li>
+    <li><span class="ing-name">Lemon juice</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">Salt</span><span class="ing-qty">0.06 tsp</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Heat oven to 400°F/200°C. Toss pita wedges with oil and salt; bake 8–10 min until crisp.</span></li>
+    <li><span>Brown beef in a skillet over medium-high 6 min, breaking it up; drain fat. Add onion 4 min, then garlic and spices 1 min.</span></li>
+    <li><span>Whisk dressing; stir garlic yogurt.</span></li>
+    <li><span>Per portion: ¼ salad veg + parsley + mint, 15g feta, 1 tbsp dressing, ¼ beef, 50g garlic yogurt, ¼ pita chips.</span></li>
+    <li><span>Friday lunch: pack beef separately (reheat 1 min); salad undressed; pita chips, dressing and yogurt in their own containers.</span></li>
+  </ol>
+  <div class="recipe-notes">A chopped salad with crisp oven-toasted pita chips and a sumac-lemon dressing, topped with warm, gently spiced ground beef (mild, no chili). Original yield: 4 (2 + 2 carry). Nutrition basis: per portion, avg.</div>
+</div>
+<div class="recipe-src" id="recipe-granola-yogurt">
+  <div class="modal-cuisine">quick breakfast · no-cook</div>
+  <h2>Greek Yogurt with Chia, Raspberries, Granola &amp; Walnuts</h2>
+  <div class="modal-meta"><span>⏱ 2 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">400</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">23g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">18g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">35g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">10g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Greek yogurt<span class="ing-note">plain 2%; 1 bowl</span></span><span class="ing-qty">170 g</span></li>
+    <li><span class="ing-name">Granola<span class="ing-note">1 bowl</span></span><span class="ing-qty">20 g</span></li>
+    <li><span class="ing-name">Chia seeds<span class="ing-note">1 bowl</span></span><span class="ing-qty">12 g</span></li>
+    <li><span class="ing-name">Frozen raspberries<span class="ing-note">1 bowl</span></span><span class="ing-qty">70 g</span></li>
+    <li><span class="ing-name">Walnuts<span class="ing-note">roughly chopped; 1 bowl</span></span><span class="ing-qty">10 g</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Spoon 170g yogurt into a bowl; stir in the chia.</span></li>
+    <li><span>Top with frozen raspberries; they soften in ~10 min.</span></li>
+    <li><span>Add granola and walnuts just before eating so the granola stays crunchy. Previous version (Weeks 20–27): 170g yogurt · 35g granola · 10g walnuts. ~380 kcal · 21g P · 16g F · 30g C · 3g fiber.*</span></li>
+  </ol>
+  <div class="recipe-notes">Standing breakfast since Week 20. Week 28 onward: less granola, plus chia and frozen raspberries for fiber (was ~3g fiber per bowl, now ~10g). Assembled same-morning, so it works on the no-cook weekday mornings (Tue–Thu). Original yield: 1 (scale per person). Nutrition basis: per bowl. Weekly totals: | Breakfasts | Greek yogurt | Granola | Chia | Raspberries | Walnuts | |---|---|---|---|---|---| | 7 (1 person) | 1,190g | 140g | 84g | 490g | 70g | | 14 (2 people) | 2,380g | 280g | 168g | 980g | 140g |.</div>
+</div>
+<div class="recipe-src" id="recipe-hoisin-chicken-thighs">
+  <div class="modal-cuisine">asian</div>
+  <h2>Hoisin Chicken Thighs with Steamed Broccoli</h2>
+  <div class="modal-meta"><span>⏱ 25 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">500</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">39g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">14g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">44g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">15g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Chicken thighs<span class="ing-note">boneless</span></span><span class="ing-qty">0.5 lb</span></li>
+    <li><span class="ing-name">Hoisin sauce</span><span class="ing-qty">1.5 tbsp</span></li>
+    <li><span class="ing-name">Soy sauce</span><span class="ing-qty">0.5 tbsp</span></li>
+    <li><span class="ing-name">Sesame oil</span><span class="ing-qty">0.5 tsp</span></li>
+    <li><span class="ing-name">Garlic<span class="ing-note">minced</span></span><span class="ing-qty">1 clove</span></li>
+    <li><span class="ing-name">Broccoli<span class="ing-note">cut into florets</span></span><span class="ing-qty">1 head</span></li>
+    <li><span class="ing-name">Scallions<span class="ing-note">sliced</span></span><span class="ing-qty">1.5 piece</span></li>
+    <li><span class="ing-name">Jasmine rice<span class="ing-note">dry</span></span><span class="ing-qty">80 g</span></li>
+    <li><span class="ing-name">Neutral oil</span><span class="ing-qty">0.5 tbsp</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Cook rice per your usual method.</span></li>
+    <li><span>Steam or blanch broccoli 3–4 min until tender-crisp. Set aside.</span></li>
+    <li><span>Heat a pan over medium-high. Add neutral oil. Cook garlic 30 sec until fragrant.</span></li>
+    <li><span>Add chicken thighs. Sear 5–6 min per side until golden and cooked through. Remove and rest 3 min, then slice.</span></li>
+    <li><span>Return sliced chicken to the pan. Add hoisin sauce, soy sauce and sesame oil. Toss to coat, cook 1 min.</span></li>
+    <li><span>Serve over rice with broccoli alongside. Top with sliced scallions. Reserve extra portions for next-day lunch carry.</span></li>
+  </ol>
+  <div class="recipe-notes">Estimated nutrition: fiber (migration, Dec 2026).</div>
+</div>
+<div class="recipe-src" id="recipe-kani-salad-bowl">
+  <div class="modal-cuisine">japanese · salad entrée</div>
+  <h2>Kani Salad Bowl with Mango, Edamame &amp; Toasted Panko</h2>
+  <div class="modal-meta"><span>⏱ 30 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">720</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">31g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">16g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">113g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">9g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Imitation crab (kani) sticks<span class="ing-note">Split: A 180g, B 137g × 2</span></span><span class="ing-qty">151 g</span></li>
+    <li><span class="ing-name">Rice (short-grain preferred)<span class="ing-note">dry + 240 ml water</span></span><span class="ing-qty">67 g</span></li>
+    <li><span class="ing-name">Rice vinegar</span><span class="ing-qty">0.67 tbsp</span></li>
+    <li><span class="ing-name">Sugar</span><span class="ing-qty">0.67 tsp</span></li>
+    <li><span class="ing-name">Salt<span class="ing-note">(rice seasoning)</span></span><span class="ing-qty">0.17 tsp</span></li>
+    <li><span class="ing-name">Frozen shelled edamame</span><span class="ing-qty">75 g</span></li>
+    <li><span class="ing-name">English cucumber</span><span class="ing-qty">0.33 piece</span></li>
+    <li><span class="ing-name">Carrots<span class="ing-note">medium</span></span><span class="ing-qty">0.67 piece</span></li>
+    <li><span class="ing-name">Mango<span class="ing-note">(~200g flesh); ripe</span></span><span class="ing-qty">0.33 piece</span></li>
+    <li><span class="ing-name">Scallions</span><span class="ing-qty">0.67 piece</span></li>
+    <li><span class="ing-name">Kewpie mayo<span class="ing-note">Dressing</span></span><span class="ing-qty">0.67 tbsp</span></li>
+    <li><span class="ing-name">Greek yogurt</span><span class="ing-qty">40 g</span></li>
+    <li><span class="ing-name">rice vinegar</span><span class="ing-qty">0.33 tbsp</span></li>
+    <li><span class="ing-name">soy sauce</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">sesame oil</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">Panko</span><span class="ing-qty">6.7 g</span></li>
+    <li><span class="ing-name">Sesame seeds</span><span class="ing-qty">0.33 tbsp</span></li>
+    <li><span class="ing-name">Sriracha<span class="ing-opt">optional</span><span class="ing-note">Person B only (optional)</span></span><span class="ing-qty">0.33 tsp</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Rinse rice 3 times. Add 240 ml water, boil, cover, lowest heat 15 min; rest covered off heat 10 min. Stir in vinegar, sugar, salt.</span></li>
+    <li><span>Boil edamame 4 min, rinse cold, drain.</span></li>
+    <li><span>Shred crab by hand. Cut cucumber, carrots and mango into thin matchsticks; slice scallions.</span></li>
+    <li><span>Whisk dressing; toss with crab, cucumber, carrot and mango.</span></li>
+    <li><span>Dry-toast panko in a skillet over medium 2–3 min until golden.</span></li>
+    <li><span>Bowls: rice, kani salad, edamame; top with panko, sesame, scallions.</span></li>
+    <li><span>Carry: pack rice, salad and edamame together; panko separate. Eat cold.</span></li>
+  </ol>
+  <div class="recipe-notes">Shredded imitation crab with cucumber, carrot and mango in a light Kewpie-yogurt dressing, over seasoned rice. Kani salad was liked alongside the Week 13 sushi bowl. Mild — sriracha goes on Person B&#39;s bowl only. Rice can be cooked the night before to cut it to 15 min. Time: 30 min (15 hands-on). Original yield: 3 (2 + 1 carry). Nutrition basis: per portion, avg.</div>
+</div>
+<div class="recipe-src" id="recipe-lamb-shawarma">
+  <div class="modal-cuisine">middle eastern</div>
+  <h2>Sheet-Pan Lamb Shawarma with Pita, Garlic Yogurt &amp; Chopped Salad</h2>
+  <div class="modal-meta"><span>⏱ 30 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">680</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">58g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">29g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">49g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">8g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Boneless leg of lamb<span class="ing-note">trimmed. Split: A 260g × 2, B 190g × 2 (raw)</span></span><span class="ing-qty">225 g</span></li>
+    <li><span class="ing-name">olive oil<span class="ing-note">Marinade</span></span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">lemon juice</span><span class="ing-qty">0.5 tbsp</span></li>
+    <li><span class="ing-name">garlic</span><span class="ing-qty">1 clove</span></li>
+    <li><span class="ing-name">cumin</span><span class="ing-qty">0.38 tsp</span></li>
+    <li><span class="ing-name">sweet paprika</span><span class="ing-qty">0.38 tsp</span></li>
+    <li><span class="ing-name">ground coriander</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">turmeric</span><span class="ing-qty">0.12 tsp</span></li>
+    <li><span class="ing-name">cinnamon</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">salt</span><span class="ing-qty">0.31 tsp</span></li>
+    <li><span class="ing-name">black pepper</span><span class="ing-qty">0.12 tsp</span></li>
+    <li><span class="ing-name">Red onion<span class="ing-note">medium (~150g), wedges</span></span><span class="ing-qty">0.25 piece</span></li>
+    <li><span class="ing-name">Whole-wheat pita</span><span class="ing-qty">1 piece</span></li>
+    <li><span class="ing-name">Greek yogurt<span class="ing-note">Garlic yogurt</span></span><span class="ing-qty">50 g</span></li>
+    <li><span class="ing-name">garlic</span><span class="ing-qty">0.25 clove</span></li>
+    <li><span class="ing-name">lemon juice</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">fresh dill</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">salt</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">English cucumber<span class="ing-note">Chopped salad</span></span><span class="ing-qty">0.25 piece</span></li>
+    <li><span class="ing-name">cherry tomatoes</span><span class="ing-qty">75 g</span></li>
+    <li><span class="ing-name">olive oil</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">lemon juice</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">salt</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">Dill pickles</span><span class="ing-qty">20 g</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Slice lamb across the grain into 5 mm strips. Toss with marinade; refrigerate 2–8 hr.</span></li>
+    <li><span>Oven 450°F/230°C. Spread lamb and onion in one layer on a foil-lined sheet pan (two if crowded). Roast 12–15 min.</span></li>
+    <li><span>Broil on high 2–3 min.</span></li>
+    <li><span>Mix garlic yogurt; dice cucumber and tomatoes and dress with oil, lemon, salt.</span></li>
+    <li><span>Warm pitas on the rack for the last 2 min. Serve in pita with yogurt, salad, pickles.</span></li>
+    <li><span>Carry: lamb + onion together, the rest separate. Reheat lamb 1½ min.</span></li>
+  </ol>
+  <div class="recipe-notes">Thin-sliced leg of lamb in a warm shawarma marinade (sweet paprika, no chili), roasted hot and broiled for crisp edges. Leg is the leanest lamb cut — gentler on Person A&#39;s stomach than shoulder. Time: 30 min active + 2 hr marinate. Original yield: 4 (2 + 2 carry). Nutrition basis: per portion, avg.</div>
+</div>
+<div class="recipe-src" id="recipe-moroccan-beef-chickpea">
+  <div class="modal-cuisine">moroccan</div>
+  <h2>Moroccan-Spiced Beef &amp; Chickpea Skillet with Couscous &amp; Roasted Veg</h2>
+  <div class="modal-meta"><span>⏱ 25 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">630</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">36g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">23g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">66g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">12g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Ground beef</span><span class="ing-qty">114 g</span></li>
+    <li><span class="ing-name">Yellow onion<span class="ing-note">(~200g), diced</span></span><span class="ing-qty">0.25 piece</span></li>
+    <li><span class="ing-name">Garlic<span class="ing-note">minced</span></span><span class="ing-qty">0.75 clove</span></li>
+    <li><span class="ing-name">Cumin</span><span class="ing-qty">0.38 tsp</span></li>
+    <li><span class="ing-name">Paprika</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Cinnamon</span><span class="ing-qty">0.12 tsp</span></li>
+    <li><span class="ing-name">Ground ginger</span><span class="ing-qty">0.12 tsp</span></li>
+    <li><span class="ing-name">Salt</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Black pepper</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">Tomato paste</span><span class="ing-qty">0.5 tbsp</span></li>
+    <li><span class="ing-name">Chickpeas<span class="ing-note">15 oz can, drained and rinsed</span></span><span class="ing-qty">3.75 oz</span></li>
+    <li><span class="ing-name">Water</span><span class="ing-qty">30 ml</span></li>
+    <li><span class="ing-name">Lemon juice</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">Fresh parsley<span class="ing-note">chopped</span></span><span class="ing-qty">0.5 tbsp</span></li>
+    <li><span class="ing-name">Whole-wheat couscous<span class="ing-note">dry + 250 ml boiling water + 1 tsp olive oil + ¼ tsp salt</span></span><span class="ing-qty">50 g</span></li>
+    <li><span class="ing-name">Costco frozen roasted vegetables<span class="ing-note">remaining ~½ bag</span></span><span class="ing-qty"></span></li>
+    <li><span class="ing-name">Greek yogurt 2%<span class="ing-note">(30g per portion)</span></span><span class="ing-qty">30 g</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Heat oven to 425°F/220°C. Spread frozen roasted veg on a sheet pan, roast 15–18 min.</span></li>
+    <li><span>Brown beef in a large skillet over medium-high 6 min; drain fat. Add onion 4 min, garlic and spices 1 min, tomato paste 1 min.</span></li>
+    <li><span>Add chickpeas and water, simmer 5 min until saucy. Finish with lemon and parsley.</span></li>
+    <li><span>Couscous: pour boiling water over couscous with oil and salt, cover 5 min, fluff.</span></li>
+    <li><span>Per portion: ¼ couscous, ¼ beef, ¼ veg, 30g yogurt. Pack Saturday lunch with yogurt separate.</span></li>
+  </ol>
+  <div class="recipe-notes">Liked in Week 19. Warm, mild spices — no chili. Original yield: 4 (2 + 2 carry). Nutrition basis: per portion, avg.</div>
+</div>
+<div class="recipe-src" id="recipe-tavuk-sote-bulgur">
+  <div class="modal-cuisine">turkish · middle eastern</div>
+  <h2>Turkish Chicken &amp; Pepper Skillet (Tavuk Sote) with Bulgur Pilaf</h2>
+  <div class="modal-meta"><span>⏱ 25 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">600</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">53g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">16g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">62g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">15g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Chicken breast<span class="ing-note">cut into 2 cm cubes; boneless skinless</span></span><span class="ing-qty">175 g</span></li>
+    <li><span class="ing-name">Bell peppers<span class="ing-note">(~400g), sliced into strips</span></span><span class="ing-qty">0.5 piece</span></li>
+    <li><span class="ing-name">Yellow onion<span class="ing-note">large (~150g), sliced</span></span><span class="ing-qty">0.12 piece</span></li>
+    <li><span class="ing-name">Tomatoes<span class="ing-note">medium (~250g), diced</span></span><span class="ing-qty">0.5 piece</span></li>
+    <li><span class="ing-name">Tomato paste</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">Garlic<span class="ing-note">minced</span></span><span class="ing-qty">0.75 clove</span></li>
+    <li><span class="ing-name">Paprika</span><span class="ing-qty">0.38 tsp</span></li>
+    <li><span class="ing-name">Cumin</span><span class="ing-qty">0.12 tsp</span></li>
+    <li><span class="ing-name">Dried oregano</span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Salt<span class="ing-note">divided</span></span><span class="ing-qty">0.25 tsp</span></li>
+    <li><span class="ing-name">Black pepper</span><span class="ing-qty">0.06 tsp</span></li>
+    <li><span class="ing-name">Olive oil</span><span class="ing-qty">0.5 tbsp</span></li>
+    <li><span class="ing-name">Bulgur<span class="ing-note">dry; coarse</span></span><span class="ing-qty">62 g</span></li>
+    <li><span class="ing-name">Butter</span><span class="ing-qty">0.25 tbsp</span></li>
+    <li><span class="ing-name">Water<span class="ing-note">(for bulgur)</span></span><span class="ing-qty">125 ml</span></li>
+    <li><span class="ing-name">Greek yogurt 2%<span class="ing-note">(30g per portion), for topping</span></span><span class="ing-qty">30 g</span></li>
+    <li><span class="ing-name">Fresh parsley<span class="ing-note">chopped</span></span><span class="ing-qty">0.5 tbsp</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Bulgur: melt the butter in a pot, toast the bulgur 1 min. Add 500ml water and ½ tsp salt, bring to a boil, cover, simmer on low 12 min. Rest off heat 5 min, fluff.</span></li>
+    <li><span>Heat the olive oil in a large skillet over medium-high. Season the chicken with ½ tsp salt and the black pepper. Sear 5–6 min until browned.</span></li>
+    <li><span>Add the onion and peppers, cook 4 min. Add the garlic, paprika, cumin and oregano, cook 30 sec.</span></li>
+    <li><span>Stir in the tomato paste and tomatoes, cook 4–5 min until saucy and the chicken reaches 165°F/74°C.</span></li>
+    <li><span>Serve over bulgur with 30g yogurt and parsley per portion. 2 portions for dinner, 2 into containers for Saturday&#39;s lunch (yogurt packed separately).</span></li>
+  </ol>
+  <div class="recipe-notes">Original yield: 4 (2 + 2 carry).</div>
+</div>
+<div class="recipe-src" id="recipe-turkey-bulgogi-bowls">
+  <div class="modal-cuisine">korean</div>
+  <h2>Ground Turkey Bulgogi Bowls with Sesame Spinach, Quick-Pickled Cucumber &amp; Egg</h2>
+  <div class="modal-meta"><span>⏱ 20 min</span><span>◎ Easy</span></div>
+  <div class="nut-box">
+    <div class="nut-box-title">Nutrition per serving (1 person)</div>
+    <div class="nut-grid">
+      <div class="nut-cell cal"><div class="val">750</div><div class="lbl">kcal</div></div>
+      <div class="nut-cell pro"><div class="val">49g</div><div class="lbl">protein</div></div>
+      <div class="nut-cell fat"><div class="val">28g</div><div class="lbl">fat</div></div>
+      <div class="nut-cell carb"><div class="val">71g</div><div class="lbl">carbs</div></div>
+      <div class="nut-cell fib"><div class="val">10g</div><div class="lbl">fiber</div></div>
+    </div>
+  </div>
+  <div class="modal-section">Ingredients (per serving)</div>
+  <ul class="ingredients-list">
+    <li><span class="ing-name">Ground turkey 93/7<span class="ing-note">Split cooked: A 135g, B 100g × 2</span></span><span class="ing-qty">151 g</span></li>
+    <li><span class="ing-name">Olive oil</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">soy sauce<span class="ing-note">Bulgogi sauce</span></span><span class="ing-qty">1 tbsp</span></li>
+    <li><span class="ing-name">honey</span><span class="ing-qty">0.5 tbsp</span></li>
+    <li><span class="ing-name">sesame oil</span><span class="ing-qty">0.33 tbsp</span></li>
+    <li><span class="ing-name">apple<span class="ing-note">grated</span></span><span class="ing-qty">30 g</span></li>
+    <li><span class="ing-name">garlic<span class="ing-note">grated</span></span><span class="ing-qty">1 clove</span></li>
+    <li><span class="ing-name">ginger<span class="ing-note">grated</span></span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">black pepper</span><span class="ing-qty">0.08 tsp</span></li>
+    <li><span class="ing-name">Cooked brown rice<span class="ing-note">from Monday (A 160g, B 125g per portion)</span></span><span class="ing-qty">137 g</span></li>
+    <li><span class="ing-name">baby spinach<span class="ing-note">Sesame spinach</span></span><span class="ing-qty">93 g</span></li>
+    <li><span class="ing-name">sesame oil</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">soy sauce</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">garlic<span class="ing-note">grated</span></span><span class="ing-qty">0.33 clove</span></li>
+    <li><span class="ing-name">sesame seeds</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">English cucumber<span class="ing-note">(~300g), thinly sliced; Quick-pickled cucumber</span></span><span class="ing-qty">0.25 piece</span></li>
+    <li><span class="ing-name">rice vinegar</span><span class="ing-qty">1 tbsp</span></li>
+    <li><span class="ing-name">honey</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">salt</span><span class="ing-qty">0.17 tsp</span></li>
+    <li><span class="ing-name">Red cabbage<span class="ing-note">shredded (left from Tuesday)</span></span><span class="ing-qty">50 g</span></li>
+    <li><span class="ing-name">Frozen shelled edamame</span><span class="ing-qty">50 g</span></li>
+    <li><span class="ing-name">Eggs<span class="ing-note">(2 fried tonight, 1 boiled for Thu lunch)</span></span><span class="ing-qty">1 piece</span></li>
+    <li><span class="ing-name">olive oil</span><span class="ing-qty">0.33 tsp</span></li>
+    <li><span class="ing-name">Scallions<span class="ing-note">sliced</span></span><span class="ing-qty">0.67 piece</span></li>
+  </ul>
+  <div class="modal-section">Method</div>
+  <ol class="steps-list">
+    <li><span>Toss cucumber with rice vinegar, honey and salt; set aside 10 min.</span></li>
+    <li><span>Small pot of water to a boil: 1 egg in for 9 min, then into cold water (Thu lunch).</span></li>
+    <li><span>Mix the bulgogi sauce.</span></li>
+    <li><span>Large skillet over medium-high with 1 tsp oil: turkey 6–7 min, breaking up, until browned. Add sauce; simmer 2–3 min until glossy and mostly absorbed.</span></li>
+    <li><span>Same time: microwave edamame (2 tbsp water, covered, 3 min) and rice (covered, 1 tbsp water, 2 min).</span></li>
+    <li><span>Wipe a second pan; wilt spinach 1–2 min with garlic. Off heat: sesame oil, soy sauce, sesame seeds.</span></li>
+    <li><span>Fry 2 eggs in 1 tsp oil, 3 min (runny yolk).</span></li>
+    <li><span>Bowls: rice, turkey, spinach, edamame, drained cucumber, cabbage, egg, scallions.</span></li>
+    <li><span>Pack Thu lunch (B): rice + turkey + spinach + edamame (reheat 1½ min); cucumber + cabbage + boiled egg separate.</span></li>
+  </ol>
+  <div class="recipe-notes">Bulgogi-style sweet soy-garlic sauce, with grated apple standing in for Asian pear, on lean ground turkey. Not spicy. Uses Monday&#39;s brown rice batch. Original yield: 3 (2 + 1 carry for Person B). Nutrition basis: per portion, avg.</div>
+</div>
+
+<!-- Recipe modal -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeOnBg(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeRecipe()">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+function showView(id, btn) {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('view-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleDay(h) {
+  const open = h.parentElement.classList.toggle('open');
+  h.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function openRecipe(id) {
+  const src = document.getElementById('recipe-' + id); if (!src) return;
+  document.getElementById('modal-body').innerHTML = src.innerHTML;
+  document.getElementById('modal-overlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeRecipe() {
+  document.getElementById('modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeOnBg(e) { if (e.target.id === 'modal-overlay') closeRecipe(); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeRecipe(); });
+</script>
+</body>
+</html>
