@@ -1,0 +1,7 @@
+# Privacy boundary: this repository is public. Everything is ignored except
+# the generated menu pages, so household data can't be committed by mistake.
+*
+!.gitignore
+!README.md
+!menus/
+!menus/*.html
